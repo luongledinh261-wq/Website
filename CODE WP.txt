@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport"content="widht=device-width, initial-scale=1.0"/>
+<tile>chat widget demo</title>
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet"/>
+<scrip type="module">
+import{ createchat} from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+createchat({
+webhookurl:'https://asia-94383106.phoaify.com/webhook/9f1d2043-4c82-48c7-9bb2-bc511aa3d286/chat'
+});
+</script>
+</head>
+<body>
+<h1>Welcome to Demo site</h1>
+<p>This is a simple demo page for testing the chat widget.</p>
+</body>
+</html>
